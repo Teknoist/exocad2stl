@@ -1,6 +1,10 @@
 trimesh==4.4.1
-requests==2.31.0
+requests==2.32.2
 typing-extensions==4.7.1
 python-telegram-bot==20.3
 setproctitle==1.2.2
 python-dotenv==0.21.1
+h11>=0.16.0 # not directly required, pinned by Snyk to avoid a vulnerability
+urllib3>=1.26.19 # not directly required, pinned by Snyk to avoid a vulnerability
+anyio>=4.4.0 # not directly required, pinned by Snyk to avoid a vulnerability
+numpy>=1.22.0 # not directly required, pinned by Snyk to avoid a vulnerability
